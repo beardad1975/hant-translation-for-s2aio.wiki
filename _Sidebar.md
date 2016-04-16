@@ -23,7 +23,7 @@
   * [讀取類比腳位](https://github.com/beardad1975/hant-translation-for-s2aio/wiki/讀取類比腳位)
   * [讀取數位腳位](https://github.com/beardad1975/hant-translation-for-s2aio/wiki/讀取數位腳位)
   * [除錯工具](https://github.com/beardad1975/hant-translation-for-s2aio/wiki/除錯工具)
-     * [回傳值說明總表](https://github.com/beardad1975/hant-translation-for-s2aio/blob/master/s2aio/miscellaneous/errors.txt)
+     * [回傳值說明總表](https://github.com/beardad1975/hant-translation-for-s2aio/wiki/errors.txt)
 
 * 範例
   * [閃爍LED](https://github.com/beardad1975/hant-translation-for-s2aio/wiki/閃爍LED)
