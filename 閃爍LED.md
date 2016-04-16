@@ -1,7 +1,7 @@
 這是一個很簡單的例子，讓Arduino上，與13號腳位連在一起的L的小LED燈閃爍。除了Arduino板以外，不需要其他的硬體。
 
 
-![](https://github.com/beardad1975/s2aio/blob/master/images/examples/blink.png)
+![](https://github.com/beardad1975/hant-translation-for-s2aio/wiki/images/examples/blink.png)
 
 程式是從「當綠旗被點一下」這個積木開始。
 
