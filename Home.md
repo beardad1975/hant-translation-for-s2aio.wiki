@@ -2,7 +2,7 @@
 
 ## **一個Scratch 2.0(離線版)的Arduino擴充程式**
 
- ![](https://github.com/beardad1975/s2aio/blob/master/images/happy.png)
+ ![](https://github.com/beardad1975/hant-translation-for-s2aio.wiki/blob/master/images/happy.png)
 
 (譯注：依需求只翻譯Scratch相關部份，Snap!相關部份請參考頁尾的原文文件)
 
