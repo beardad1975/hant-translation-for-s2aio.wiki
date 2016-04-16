@@ -8,7 +8,7 @@
 
 不需要學習C++程式語言，你只要透過 [Scratch](scratch.mit.edu)的圖形化程式語言，就可以控制與監控Arduino電路板。
 
-![](https://github.com/beardad1975/s2aio/blob/master/images/examples/blink.png)
+![](https://github.com/beardad1975/hant-translation-for-s2aio/wiki/images/examples/blink.png)
 
 ### **s2aio的程式積木有以下各國語言的翻譯:**
 * 英文 (EN)
