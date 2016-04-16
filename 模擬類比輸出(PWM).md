@@ -1,4 +1,4 @@
-![](https://github.com/beardad1975/s2aio/blob/master/images/blocks/analogWrite.png)
+![](https://github.com/beardad1975/hant-translation-for-s2aio/wiki/images/blocks/analogWrite.png)
 
 這個積木的功能是設定模擬類比輸出(PWM)的腳位。
 
