@@ -1,0 +1,31 @@
+* [首頁](https://github.com/beardad1975/s2aio/wiki)
+
+* 在安裝s2aio之前
+  * [安裝 Python 3.5](https://github.com/beardad1975/s2aio/wiki/安裝-Python-3.5)
+  * [安裝 Arduino IDE](https://github.com/beardad1975/s2aio/wiki/安裝-Arduino-IDE)
+  * [在Arduino上安裝 FirmataPlus(韌體)](https://github.com/beardad1975/s2aio/wiki/上傳-FirmataPlus韌體到Arduino)
+  * [安裝 Scratch 離線編輯器](https://github.com/beardad1975/s2aio/wiki/安裝Scratch離線編輯器)
+
+* [安裝 s2aio](https://github.com/beardad1975/s2aio/wiki/安裝s2aio)
+
+* 啟動 s2aio
+  * [s2aio配合Scratch的啟動與設定方法](https://github.com/beardad1975/s2aio/wiki/s2aio配合Scratch的啟動與設定方法)
+  
+
+* [s2aio程式積木](https://github.com/beardad1975/s2aio/wiki/s2aio程式積木)
+  * [設定類比腳位](https://github.com/beardad1975/s2aio/wiki/設定類比腳位)
+  * [設定數位腳位](https://github.com/beardad1975/s2aio/wiki/設定數位腳位)
+  * [模擬類比輸出(PWM)](https://github.com/beardad1975/s2aio/wiki/模擬類比輸出(PWM))
+  * [數位輸出](https://github.com/beardad1975/s2aio/wiki/數位輸出)
+  * [播放音調](https://github.com/beardad1975/s2aio/wiki/播放音調)
+  * [關閉音調](https://github.com/beardad1975/s2aio/wiki/關閉音調)
+  * [伺服機(伺服馬達)](https://github.com/beardad1975/s2aio/wiki/伺服機(伺服馬達))
+  * [讀取類比腳位](https://github.com/beardad1975/s2aio/wiki/讀取類比腳位)
+  * [讀取數位腳位](https://github.com/beardad1975/s2aio/wiki/讀取數位腳位)
+  * [除錯工具](https://github.com/beardad1975/s2aio/wiki/除錯工具)
+     * [回傳值說明總表](https://github.com/beardad1975/s2aio/blob/master/s2aio/miscellaneous/errors.txt)
+
+* 範例
+  * [閃爍LED](https://github.com/beardad1975/s2aio/wiki/閃爍LED)
+  * [使用超音波](https://github.com/beardad1975/s2aio/wiki/使用超音波)
+  
